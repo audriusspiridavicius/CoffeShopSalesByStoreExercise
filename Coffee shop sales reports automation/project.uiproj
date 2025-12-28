@@ -1,0 +1,6 @@
+{
+  "Name": "Coffee shop sales reports automation",
+  "ProjectType": "Process",
+  "Description": "Coffee shop sales reports automation",
+  "MainFile": "Main.xaml"
+}
